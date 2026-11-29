@@ -1,20 +1,36 @@
-This repository contains a sample plugin package for [yt-dlp](https://github.com/yt-dlp/yt-dlp#readme). 
+[yt-dlp](https://github.com/yt-dlp/yt-dlp) plugin featuring:
 
-See [yt-dlp plugins](https://github.com/yt-dlp/yt-dlp#plugins) for more details.
+- an extractor for https://eteatru.ro - radio theatre archive from Romania's public broadcaster "Radio România" 
 
+## installation
 
-## Installation
+Local installation:
 
-Requires yt-dlp `2023.01.02` or above.
-
-You can install this package with pip:
-```
-python3 -m pip install -U https://github.com/yt-dlp/yt-dlp-sample-plugins/archive/master.zip
+```bash
+mkdir -p ~/.config/yt-dlp/plugins
+cd ~/.config/yt-dlp/plugins
+git clone https://github.com/stefantalpalaru/yt-dlp-stefantalpalaru.git
 ```
 
 See [installing yt-dlp plugins](https://github.com/yt-dlp/yt-dlp#installing-plugins) for the other methods this plugin package can be installed.
 
+## usage
 
-## Development
+```bash
+yt-dlp https://eteatru.ro/spectacole/peripetiile-soldatului-vejk-id119.html
+```
+
+## development
 
 See the [Plugin Development](https://github.com/yt-dlp/yt-dlp/wiki/Plugin-Development) section of the yt-dlp wiki.
+
+## license
+
+[Unlicense](https://unlicense.org/)
+
+## credits
+
+- author: Ștefan Talpalaru <stefantalpalaru@yahoo.com>
+
+- homepage: https://github.com/stefantalpalaru/yt-dlp-stefantalpalaru
+
